@@ -6,7 +6,8 @@ public enum TransportMode {
 	TRAIN(Integer.MAX_VALUE, false, true, true, true, 8),
 	BOAT(1, false, true, true, true, 8),
 	CABLE_CAR(1, true, false, false, false, 8),
-	AIRPLANE(1, false, true, false, false, 16);
+	AIRPLANE(1, false, true, false, false, 16),
+	BUS(1, false, true, true, true, 8);
 
 	public final int maxLength;
 	public final boolean continuousMovement;

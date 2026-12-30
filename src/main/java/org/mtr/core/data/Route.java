@@ -125,6 +125,7 @@ public final class Route extends RouteSchema {
 			case TRAIN -> routeType == RouteType.LIGHT_RAIL ? 0 : 2;
 			case BOAT -> 4;
 			case CABLE_CAR -> 6;
+			case BUS -> 3;
 			default -> 3;
 		};
 	}

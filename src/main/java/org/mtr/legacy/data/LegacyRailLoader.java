@@ -36,7 +36,7 @@ public final class LegacyRailLoader {
 				final String modelKey = railNodeConnection.getModelKey();
 				final ObjectArrayList<String> styles;
 				if (modelKey.isEmpty()) {
-					styles = transportMode == TransportMode.BOAT ? new ObjectArrayList<>() : ObjectArrayList.of("default");
+					styles = transportMode == TransportMode.BOAT || transportMode == TransportMode.BUS ? new ObjectArrayList<>() : ObjectArrayList.of("default");
 				} else if (modelKey.equals("null")) {
 					styles = new ObjectArrayList<>();
 				} else {
